@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Pulso Treino Diário",
+    "slug": "pulso-treino-diario",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": { "backgroundColor": "#071426" },
+    "android": { "package": "com.pulso.treinodiario" },
+    "ios": { "supportsTablet": true },
+    "web": { "bundler": "metro", "name": "Pulso Treino Diário" }
+  }
+}
