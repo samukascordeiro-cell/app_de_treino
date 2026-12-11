@@ -30,8 +30,14 @@ npx expo start --web
 ## Demonstração no celular
 1. Instale **Expo Go** no Android ou iPhone.
 2. Conecte o computador e o celular à mesma rede Wi-Fi.
-3. Rode `npx expo start`.
+3. Rode `npm start` (equivale a `npx expo start --lan`) para liberar o acesso pela rede local.
 4. Leia o QR code exibido no terminal/navegador com o Expo Go (no iPhone, a câmera também pode reconhecer o QR).
+
+Se o celular e o computador não estiverem na mesma rede (ou a rede bloquear a conexão), use o modo túnel:
+
+```bash
+npm run start:tunnel
+```
 
 ## Publicar e obter link público
 Este pacote está pronto para ser executado, mas ainda não foi publicado em uma hospedagem externa. Para gerar uma URL pública, faça upload do projeto para uma conta Expo e rode `npx expo export --platform web`; publique a pasta `dist` em um serviço de hospedagem estática, como Netlify ou Vercel. O link público só existe depois dessa publicação.
