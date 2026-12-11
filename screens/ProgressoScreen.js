@@ -87,7 +87,7 @@ export default function ProgressoScreen({ navigation }) {
       showsVerticalScrollIndicator={false}
     >
       <View style={styles.section}>
-        <Text style={styles.kicker}>Seu desempenho</Text>
+        <Text style={styles.kicker}>Evolução</Text>
         <Text style={styles.title}>Acompanhe sua constância</Text>
         <Text style={styles.subtitle}>
           Cada treino concluído fica registrado aqui, com data, duração e número
