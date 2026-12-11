@@ -11,7 +11,7 @@ Aplicativo Expo/React Native de rotina de exercícios matinais, com identidade v
 - Dados de treinos salvos localmente no dispositivo com AsyncStorage.
 - Progresso da missão atualizado conforme as etapas são marcadas.
 - Registro local do treino após concluir todas as etapas.
-- Componentes reutilizados do projeto recebido: `CampoTexto`, `MeuBotao`, `MeuCartao` e `RegistroCard` (o campo de texto fica disponível para futuras personalizações).
+- Telas em `screens/`, etapas do circuito em `data/treino.js` e estilos compartilhados em `screens/theme.js`.
 
 ## Rodar no computador
 Requer Node.js LTS. Na pasta do projeto:
@@ -40,7 +40,8 @@ npm run start:tunnel
 ```
 
 ## Publicar e obter link público
-Este pacote está pronto para ser executado, mas ainda não foi publicado em uma hospedagem externa. Para gerar uma URL pública, faça upload do projeto para uma conta Expo e rode `npx expo export --platform web`; publique a pasta `dist` em um serviço de hospedagem estática, como Netlify ou Vercel. O link público só existe depois dessa publicação.
+O projeto está configurado para deploy automático na Vercel a cada push na branch `main`. A Vercel roda `npx expo export --platform web` e publica a pasta `dist` (veja `vercel.json`). O link público é:
+https://appdetreino-kappa.vercel.app
 
 ## Observação
 O horário 06:30 é uma rotina sugerida dentro do app, não um alarme/notificação do sistema. O circuito é geral e deve ser adaptado ao condicionamento de cada pessoa.

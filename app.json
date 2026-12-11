@@ -8,6 +8,6 @@
     "splash": { "backgroundColor": "#071426" },
     "android": { "package": "com.pulso.treinodiario" },
     "ios": { "supportsTablet": true },
-    "web": { "bundler": "metro", "name": "Pulso Treino Diário" }
+    "web": { "bundler": "metro", "output": "single", "name": "Pulso Treino Diário" }
   }
 }
